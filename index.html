@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Penjadwalan Kelompok | Praktikum</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .hero-bg {
+        background-image: linear-gradient(135deg, rgba(15,23,42,0.92), rgba(15,23,42,0.75)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80');
+        background-size: cover;
+        background-position: center;
+        filter: grayscale(40%);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-900">
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur shadow-sm">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        <div>
+          <p class="text-slate-400 font-semibold">Project Kelompok</p>
+          <h1 class="text-xl font-bold">Sistem Penjadwalan Pintar</h1>
+        </div>
+        <nav class="hidden items-center gap-6 md:flex text-sm text-slate-600">
+          <a href="#fitur" class="hover:text-slate-900">Fitur</a>
+          <a href="#jadwal" class="hover:text-slate-900">Jadwal</a>
+          <a href="#tim" class="hover:text-slate-900">Tim</a>
+          <a href="#kontak" class="hover:text-slate-900">Kontak</a>
+        </nav>
+        <a href="#mulai" class="rounded-full bg-slate-900 px-5 py-2.5 text-white shadow-lg shadow-slate-900/20 transition hover:bg-slate-700">Mulai</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-bg relative overflow-hidden">
+        <div class="absolute inset-0 bg-slate-950/40"></div>
+        <div class="relative mx-auto max-w-7xl px-6 py-24 sm:py-32">
+          <div class="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+            <div class="text-white">
+              <span class="inline-flex rounded-full bg-white/10 px-4 py-2 text-sm uppercase tracking-[0.3em] text-slate-200">Tema: Penjadwalan</span>
+              <h2 class="mt-8 text-4xl font-semibold tracking-tight sm:text-5xl">Kelola waktu tim Anda dengan lebih mudah dan akurat</h2>
+              <p class="mt-6 max-w-xl text-lg leading-8 text-slate-200/90">Aplikasi penjadwalan kelompok kami membantu perencanaan tugas, rapat, dan deadline proyek agar setiap anggota selalu selaras.</p>
+              <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+                <a href="#jadwal" class="inline-flex items-center justify-center rounded-full bg-slate-200 px-6 py-3 text-base font-semibold text-slate-900 shadow-lg shadow-slate-400/20 transition hover:bg-slate-300">Lihat Jadwal</a>
+                <a href="#fitur" class="inline-flex items-center justify-center rounded-full border border-white/20 bg-slate-800/90 px-6 py-3 text-base font-semibold text-slate-100 transition hover:bg-slate-700/95">Pelajari Fitur</a>
+              </div>
+            </div>
+            <div class="rounded-[32px] border border-white/15 bg-white/10 p-6 shadow-2xl shadow-slate-950/20 backdrop-blur-lg">
+              <div class="overflow-hidden rounded-3xl border border-white/10 bg-slate-900/75 p-4">
+                <img src="https://i.pinimg.com/736x/e0/bd/95/e0bd95fa9b2b1dfee4cfb0bbd1b2774f.jpg" />
+              </div>
+              <div class="mt-6 space-y-3 text-slate-100">
+                <p class="text-sm uppercase tracking-[0.3em] text-emerald-300">Penjadwalan Kolaboratif</p>
+                <h3 class="text-2xl font-semibold">Visualisasi jadwal interaktif</h3>
+                <p class="text-slate-300">Gunakan tampilan kalender, daftar tugas, dan kartu timeline untuk menyusun aktivitas kelompok dengan cepat dan rapi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="fitur" class="mx-auto max-w-7xl px-6 py-20">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Fitur Utama</p>
+          <h2 class="mt-4 text-3xl font-semibold text-slate-900 sm:text-4xl">Semua yang dibutuhkan tim untuk tetap produktif</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-slate-600">Desain responsif dan fungsionalitas yang mudah diakses di desktop maupun mobile, disesuaikan untuk proyek kelompok Anda.</p>
+        </div>
+        <div class="mt-16 grid gap-8 md:grid-cols-3">
+          <article class="rounded-3xl border border-slate-200/80 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600">1</div>
+            <h3 class="mt-6 text-xl font-semibold text-slate-900">Jadwal Dinamis</h3>
+            <p class="mt-4 text-slate-600">Buat, ubah, dan sinkronkan tugas serta rapat secara real-time dengan tampilan timeline yang jelas.</p>
+          </article>
+          <article class="rounded-3xl border border-slate-200/80 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-100 text-slate-900">2</div>
+            <h3 class="mt-6 text-xl font-semibold text-slate-900">Status Tugas</h3>
+            <p class="mt-4 text-slate-600">Pantau status tugas secara instan dari belum dikerjakan hingga selesai dalam satu tampilan ringkas.</p>
+          </article>
+          <article class="rounded-3xl border border-slate-200/80 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">3</div>
+            <h3 class="mt-6 text-xl font-semibold text-slate-900">Laporan Proyek</h3>
+            <p class="mt-4 text-slate-600">Pantau progres tugas, jam kerja, dan pencapaian milestone dalam satu dashboard terpusat.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="buat-jadwal" class="mx-auto max-w-7xl px-6 py-20">
+        <div class="rounded-[32px] border border-slate-200/80 bg-white p-8 shadow-xl shadow-slate-200/10">
+          <div class="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Fitur Baru</p>
+              <h2 class="mt-4 text-3xl font-semibold text-slate-900">Buat Jadwal dengan Mudah</h2>
+              <p class="mt-4 max-w-2xl text-slate-600">Isi detail kegiatan, pilih tanggal, dan tambahkan anggota tim untuk membuat jadwal grup langsung dari dashboard.</p>
+            </div>
+            <form class="space-y-4 rounded-3xl bg-slate-950 p-6 text-slate-100 shadow-lg shadow-slate-950/20">
+              <div>
+                <label class="block text-sm font-medium text-slate-300">Nama Kegiatan</label>
+                <input type="text" placeholder="Rapat desain" class="mt-2 w-full rounded-2xl border border-slate-700 bg-slate-900 px-4 py-3 text-slate-100 outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-500/30" />
+              </div>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label class="block text-sm font-medium text-slate-300">Tanggal</label>
+                  <input type="date" class="mt-2 w-full rounded-2xl border border-slate-700 bg-slate-900 px-4 py-3 text-slate-100 outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-500/30" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-300">Waktu</label>
+                  <input type="time" class="mt-2 w-full rounded-2xl border border-slate-700 bg-slate-900 px-4 py-3 text-slate-100 outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-500/30" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-slate-300">Peserta</label>
+                <input type="text" placeholder="Alya, Budi, Chandra" class="mt-2 w-full rounded-2xl border border-slate-700 bg-slate-900 px-4 py-3 text-slate-100 outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-500/30" />
+              </div>
+              <button type="button" class="inline-flex w-full items-center justify-center rounded-2xl bg-slate-100 px-5 py-3 text-base font-semibold text-slate-950 transition hover:bg-slate-200">Buat Jadwal</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="jadwal" class="bg-slate-950 text-slate-100">
+        <div class="mx-auto max-w-7xl px-6 py-20">
+          <div class="grid gap-12 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-300">Tampilan Jadwal</p>
+              <h2 class="mt-4 text-3xl font-semibold">Sistem penjadwalan yang mudah dilihat dan diatur</h2>
+              <p class="mt-6 max-w-xl text-slate-300">Dengan interface yang responsif, anggota tim bisa mengakses jadwal kapan pun dari laptop, tablet, atau ponsel.</p>
+              <div class="mt-8 space-y-4 sm:flex sm:items-center sm:gap-4 sm:space-y-0">
+                <div class="rounded-3xl bg-slate-900/90 p-5 shadow-xl shadow-slate-950/40">
+                  <p class="text-sm uppercase tracking-[0.3em] text-slate-400">Rapat</p>
+                  <p class="mt-2 text-xl font-semibold">10:00 - 11:00</p>
+                </div>
+                <div class="rounded-3xl bg-slate-900/90 p-5 shadow-xl shadow-slate-950/40">
+                  <p class="text-sm uppercase tracking-[0.3em] text-slate-400">Deadline</p>
+                  <p class="mt-2 text-xl font-semibold">15 Mei 2026</p>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-[32px] border border-white/10 bg-white/10 p-6 shadow-2xl shadow-slate-950/25 backdrop-blur-lg">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="rounded-3xl bg-slate-900/90 p-6">
+                  <h3 class="text-lg font-semibold text-white">Senin</h3>
+                  <p class="mt-3 text-slate-300">Review konsep UI/UX, alokasi tugas, penjadwalan sprint.</p>
+                </div>
+                <div class="rounded-3xl bg-slate-900/90 p-6">
+                  <h3 class="text-lg font-semibold text-white">Rabu</h3>
+                  <p class="mt-3 text-slate-300">Presentasi prototype, perbaikan fitur, timeline akhir.</p>
+                </div>
+                <div class="rounded-3xl bg-slate-900/90 p-6">
+                  <h3 class="text-lg font-semibold text-white">Jumat</h3>
+                  <p class="mt-3 text-slate-300">Uji pengguna, sinkronisasi repo, finalisasi dokumentasi.</p>
+                </div>
+                <div class="rounded-3xl bg-slate-900/90 p-6">
+                  <h3 class="text-lg font-semibold text-white">Minggu</h3>
+                  <p class="mt-3 text-slate-300">Evaluasi progres, perencanaan sprint berikutnya, review tugas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tim" class="mx-auto max-w-7xl px-6 py-20">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-400">Tim Kami</p>
+          <h2 class="mt-4 text-3xl font-semibold text-slate-900">Anggota kelompok yang berkolaborasi</h2>
+        </div>
+        <div class="mt-12 grid gap-8 md:grid-cols-3">
+          <div class="rounded-3xl bg-slate-900 p-8 text-slate-100 shadow-xl shadow-slate-900/20">
+            <img class="h-24 w-24 rounded-full border-4 border-slate-500 object-cover" src="https://i.pinimg.com/736x/8a/e9/e9/8ae9e92fa4e69967aa61bf2bda967b7b.jpg" />
+            <h3 class="mt-6 text-xl font-semibold">Irfan</h3>
+            <p class="mt-2 text-slate-400">UI/UX Designer</p>
+          </div>
+          <div class="rounded-3xl bg-slate-900 p-8 text-slate-100 shadow-xl shadow-slate-900/20">
+            <img class="h-24 w-24 rounded-full border-4 border-slate-500 object-cover" src="https://i.pinimg.com/736x/8a/e9/e9/8ae9e92fa4e69967aa61bf2bda967b7b.jpg" />
+            <h3 class="mt-6 text-xl font-semibold">Al</h3>
+            <p class="mt-2 text-slate-400">Front-end Developer</p>
+          </div>
+          <div class="rounded-3xl bg-slate-900 p-8 text-slate-100 shadow-xl shadow-slate-900/20">
+            <img class="h-24 w-24 rounded-full border-4 border-slate-500 object-cover" src="https://i.pinimg.com/736x/8a/e9/e9/8ae9e92fa4e69967aa61bf2bda967b7b.jpg" />
+            <h3 class="mt-6 text-xl font-semibold">Arib</h3>
+            <p class="mt-2 text-slate-400">Back-end Developer</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontak" class="bg-slate-900 px-6 py-20 text-white">
+        <div class="mx-auto max-w-7xl rounded-[40px] bg-white/10 p-10 shadow-2xl shadow-slate-950/20 backdrop-blur-lg sm:p-14">
+          <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-400">Butuh bantuan?</p>
+              <h2 class="mt-4 text-3xl font-semibold">Mau mulai menjadwalkan tugas kelompok sekarang?</h2>
+              <p class="mt-4 max-w-xl text-slate-100/90">Hubungi tim kami untuk demo, ide, atau integrasi dengan sistem belajar Anda.</p>
+            </div>
+            <div class="space-y-4">
+              <a href="mailto:tim@email.com" class="block rounded-3xl bg-slate-200 px-6 py-4 text-center font-semibold text-slate-900 transition hover:bg-slate-300">Kirim Email</a>
+              <a href="#" class="block rounded-3xl border border-white/20 bg-slate-800/90 px-6 py-4 text-center font-semibold text-white transition hover:bg-slate-700/95">Jadwalkan Demo</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200/80 bg-white py-6">
+      <div class="mx-auto flex max-w-7xl flex-col gap-4 px-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Penjadwalan Kelompok. Semua hak dilindungi.</p>
+        <p>Dibuat untuk Praktikum Pengembangan Desain Web.</p>
+      </div>
+    </footer>
+  </body>
+</html>
